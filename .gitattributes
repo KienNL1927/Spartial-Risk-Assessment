@@ -1,0 +1,2 @@
+outputs/analysis/clean_events.csv filter=lfs diff=lfs merge=lfs -text
+outputs/predictions/model.joblib filter=lfs diff=lfs merge=lfs -text

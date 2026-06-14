@@ -1,0 +1,14 @@
+[paths]
+events = "data/raw/ukraine_conflict_events.csv"
+osm = "data/raw/osm/ukraine-latest-free.gpkg"
+analysis_output = "outputs/analysis"
+database = "outputs/risk_assessment.sqlite"
+prediction_output = "outputs/predictions"
+
+[analysis]
+grid_size_km = 25
+top_hotspots = 25
+
+[prediction]
+horizon_days = 14
+top_predictions = 30

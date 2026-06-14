@@ -1,0 +1,14 @@
+event_date,latitude,longitude,location,admin1,admin2,event_type,fatalities
+2022-03-01,50.4501,30.5234,Kyiv,Kyiv City,Kyiv,missile strike,2
+2022-03-05,50.4520,30.5200,Kyiv,Kyiv City,Kyiv,shelling,1
+2022-04-10,49.9935,36.2304,Kharkiv,Kharkiv,Kharkiv,battle,3
+2022-04-25,49.9808,36.2527,Kharkiv,Kharkiv,Kharkiv,artillery attack,4
+2022-05-12,46.4825,30.7233,Odesa,Odesa,Odesa,explosion,1
+2022-06-02,47.8388,35.1396,Zaporizhzhia,Zaporizhzhia,Zaporizhzhia,infrastructure strike,5
+2022-07-03,50.4501,30.5234,Kyiv,Kyiv City,Kyiv,air strike,2
+2022-08-18,49.9935,36.2304,Kharkiv,Kharkiv,Kharkiv,shelling,2
+2022-09-22,47.8388,35.1396,Zaporizhzhia,Zaporizhzhia,Zaporizhzhia,battle,6
+2022-10-01,46.4825,30.7233,Odesa,Odesa,Odesa,missile strike,2
+2022-11-13,50.4501,30.5234,Kyiv,Kyiv City,Kyiv,infrastructure strike,3
+2022-12-24,49.9935,36.2304,Kharkiv,Kharkiv,Kharkiv,missile strike,4
+

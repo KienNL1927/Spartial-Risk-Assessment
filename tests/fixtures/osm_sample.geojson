@@ -1,0 +1,31 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"name": "Kyiv Hospital", "amenity": "hospital"},
+      "geometry": {"type": "Point", "coordinates": [30.522, 50.451]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Kyiv Shelter", "amenity": "shelter"},
+      "geometry": {"type": "Point", "coordinates": [30.530, 50.455]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Kharkiv Station", "railway": "station"},
+      "geometry": {"type": "Point", "coordinates": [36.229, 49.990]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Odesa Residential", "landuse": "residential"},
+      "geometry": {"type": "Point", "coordinates": [30.720, 46.480]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "M18", "highway": "primary"},
+      "geometry": {"type": "LineString", "coordinates": [[35.12, 47.83], [35.16, 47.85]]}
+    }
+  ]
+}
+
