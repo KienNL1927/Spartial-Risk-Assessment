@@ -1,0 +1,12 @@
+{
+  "database": "outputs\\risk_assessment.sqlite",
+  "tables": {
+    "clean_events": 154251,
+    "grid_summary": 597,
+    "monthly_summary": 37,
+    "density_summary": 597,
+    "sensitivity_analysis": 7,
+    "hotspots": 25,
+    "amenity_exposure": 25
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "events": {
+    "rows": 154251,
+    "start_date": "2022-04-19",
+    "end_date": "2025-04-18",
+    "grid_cells": 597
+  },
+  "osm_features": {
+    "rows": 459022,
+    "feature_types": {
+      "residential": 203477,
+      "road": 154862,
+      "transport_station": 45189,
+      "education": 23472,
+      "healthcare": 22427,
+      "shelter": 9595
+    }
+  },
+  "analysis": {
+    "grid_size_km": 25.0,
+    "top_hotspots": 25,
+    "highest_priority_score": 67.16859337428087,
+    "highest_risk_grid": "214:112",
+    "leaflet_maps": [
+      "maps/raw_events_clustered.html",
+      "maps/hotspots.html",
+      "maps/severity.html",
+      "maps/infrastructure_exposure.html",
+      "maps/priority_ranking.html",
+      "maps/density_heatmap.html"
+    ],
+    "advanced_method": "Leaflet density heatmap from grid-level event density"
+  },
+  "top_hotspots": [
+    {
+      "grid_id": "214:112",
+      "grid_center_lat": 48.1981981981982,
+      "grid_center_lon": 37.69850756415229,
+      "event_count": 7531,
+      "severity_sum": 31193.797443615484,
+      "priority_score": 67.16859337428087
+    },
+    {
+      "grid_id": "215:113",
+      "grid_center_lat": 48.42342342342342,
+      "grid_center_lon": 38.035101381689365,
+      "event_count": 5792,
+      "severity_sum": 24073.09545074981,
+      "priority_score": 58.20546265461386
+    },
+    {
+      "grid_id": "207:97",
+      "grid_center_lat": 46.62162162162162,
+      "grid_center_lon": 32.64960030109618,
+      "event_count": 4369,
+      "severity_sum": 24929.537290053664,
+      "priority_score": 53.690275441407806
+    },
+    {
+      "grid_id": "213:111",
+      "grid_center_lat": 47.972972972972975,
+      "grid_center_lon": 37.361913746615215,
+      "event_count": 5312,
+      "severity_sum": 22630.586149428378,
+      "priority_score": 52.373950911504075
+    },
+    {
+      "grid_id": "212:109",
+      "grid_center_lat": 47.747747747747745,
+      "grid_center_lon": 36.688726111541065,
+      "event_count": 5109,
+      "severity_sum": 21843.424732387073,
+      "priority_score": 50.09493697650612
+    },
+    {
+      "grid_id": "216:113",
+      "grid_center_lat": 48.64864864864865,
+      "grid_center_lon": 38.035101381689365,
+      "event_count": 4959,
+      "severity_sum": 20083.004711585116,
+      "priority_score": 48.23594387733267
+    },
+    {
+      "grid_id": "213:112",
+      "grid_center_lat": 47.972972972972975,
+      "grid_center_lon": 37.69850756415229,
+      "event_count": 4267,
+      "severity_sum": 19244.774274784486,
+      "priority_score": 48.11292092862833
+    },
+    {
+      "grid_id": "218:113",
+      "grid_center_lat": 49.0990990990991,
+      "grid_center_lon": 38.035101381689365,
+      "event_count": 4024,
+      "severity_sum": 17350.506420313475,
+      "priority_score": 42.141004391301145
+    },
+    {
+      "grid_id": "211:106",
+      "grid_center_lat": 47.52252252252252,
+      "grid_center_lon": 35.678944658929844,
+      "event_count": 3940,
+      "severity_sum": 16915.319004631314,
+      "priority_score": 40.67063037980003
+    },
+    {
+      "grid_id": "214:111",
+      "grid_center_lat": 48.1981981981982,
+      "grid_center_lon": 37.361913746615215,
+      "event_count": 3518,
+      "severity_sum": 18355.436779393527,
+      "priority_score": 39.91514898278623
+    }
+  ]
+}

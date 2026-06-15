@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conflict Hotspots</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+  <style>
+    html, body, #map { height: 100%; margin: 0; }
+    body { font-family: Arial, sans-serif; }
+    .panel {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.15);
+      color: #111827;
+      line-height: 1.35;
+      padding: 10px 12px;
+    }
+    .title { font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+    .legend { font-size: 12px; max-width: 260px; }
+    .leaflet-popup-content { min-width: 190px; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  
+  <script>
+const map = L.map('map', { preferCanvas: true }).setView([48.64865, 33.65938], 6);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 18,
+  attribution: '&copy; OpenStreetMap contributors'
+}).addTo(map);
+const titleControl = L.control({ position: 'topright' });
+titleControl.onAdd = () => {
+  const div = L.DomUtil.create('div', 'panel');
+  div.innerHTML = '<div class="title">Conflict Hotspots</div><div>Ukraine conflict risk analysis, 2022-2025</div>';
+  return div;
+};
+titleControl.addTo(map);
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (ch) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function addLegend(title, lines) {
+  const legend = L.control({ position: 'bottomleft' });
+  legend.onAdd = () => {
+    const div = L.DomUtil.create('div', 'panel legend');
+    div.innerHTML = `<strong>${escapeHtml(title)}</strong><br>${lines.map(escapeHtml).join('<br>')}`;
+    return div;
+  };
+  legend.addTo(map);
+}
+
+const records = [{"lat": 48.1981981981982, "lon": 37.69850756415229, "grid_id": "214:112", "value": 67.169, "rank": 1, "radius": 27.0, "color": "#7f1d1d", "popup": "event_count: 7531<br>severity_sum: 31193.797<br>risk_score: 99.241<br>priority_score: 67.169"}, {"lat": 48.42342342342342, "lon": 38.035101381689365, "grid_id": "215:113", "value": 58.205, "rank": 2, "radius": 25.479597971012872, "color": "#7f1d1d", "popup": "event_count: 5792<br>severity_sum: 24073.095<br>risk_score: 79.334<br>priority_score: 58.205"}, {"lat": 46.62162162162162, "lon": 32.64960030109618, "grid_id": "207:97", "value": 53.69, "rank": 3, "radius": 24.669230512590907, "color": "#7f1d1d", "popup": "event_count: 4369<br>severity_sum: 24929.537<br>risk_score: 71.325<br>priority_score: 53.69"}, {"lat": 47.972972972972975, "lon": 37.361913746615215, "grid_id": "213:111", "value": 52.374, "rank": 4, "radius": 24.426618987185844, "color": "#7f1d1d", "popup": "event_count: 5312<br>severity_sum: 22630.586<br>risk_score: 74.064<br>priority_score: 52.374"}, {"lat": 47.747747747747745, "lon": 36.688726111541065, "grid_id": "212:109", "value": 50.095, "rank": 5, "radius": 23.9992506095047, "color": "#dc2626", "popup": "event_count: 5109<br>severity_sum: 21843.425<br>risk_score: 71.661<br>priority_score: 50.095"}, {"lat": 48.64864864864865, "lon": 38.035101381689365, "grid_id": "216:113", "value": 48.236, "rank": 6, "radius": 23.643392575830152, "color": "#dc2626", "popup": "event_count: 4959<br>severity_sum: 20083.005<br>risk_score: 67.547<br>priority_score: 48.236"}, {"lat": 47.972972972972975, "lon": 37.69850756415229, "grid_id": "213:112", "value": 48.113, "rank": 7, "radius": 23.61960295741717, "color": "#dc2626", "popup": "event_count: 4267<br>severity_sum: 19244.774<br>risk_score: 61.846<br>priority_score: 48.113"}, {"lat": 49.0990990990991, "lon": 38.035101381689365, "grid_id": "218:113", "value": 42.141, "rank": 8, "radius": 22.425770710548186, "color": "#dc2626", "popup": "event_count: 4024<br>severity_sum: 17350.506<br>risk_score: 57.889<br>priority_score: 42.141"}, {"lat": 47.52252252252252, "lon": 35.678944658929844, "grid_id": "211:106", "value": 40.671, "rank": 9, "radius": 22.119063623071156, "color": "#dc2626", "popup": "event_count: 3940<br>severity_sum: 16915.319<br>risk_score: 57.309<br>priority_score: 40.671"}, {"lat": 48.1981981981982, "lon": 37.361913746615215, "grid_id": "214:111", "value": 39.915, "rank": 10, "radius": 21.95931986506832, "color": "#dc2626", "popup": "event_count: 3518<br>severity_sum: 18355.437<br>risk_score: 54.412<br>priority_score: 39.915"}, {"lat": 48.42342342342342, "lon": 37.69850756415229, "grid_id": "215:112", "value": 39.512, "rank": 11, "radius": 21.873461510493517, "color": "#dc2626", "popup": "event_count: 3359<br>severity_sum: 14966.502<br>risk_score: 50.942<br>priority_score: 39.512"}, {"lat": 49.77477477477478, "lon": 37.69850756415229, "grid_id": "221:112", "value": 38.633, "rank": 12, "radius": 21.684651332456408, "color": "#dc2626", "popup": "event_count: 3639<br>severity_sum: 16478.654<br>risk_score: 54.194<br>priority_score: 38.633"}, {"lat": 48.873873873873876, "lon": 38.035101381689365, "grid_id": "217:113", "value": 36.235, "rank": 13, "radius": 21.15860943398277, "color": "#dc2626", "popup": "event_count: 3343<br>severity_sum: 13912.848<br>risk_score: 49.546<br>priority_score: 36.235"}, {"lat": 48.64864864864865, "lon": 37.69850756415229, "grid_id": "216:112", "value": 33.987, "rank": 14, "radius": 20.649276581907557, "color": "#dc2626", "popup": "event_count: 2523<br>severity_sum: 10907.653<br>risk_score: 39.532<br>priority_score: 33.987"}, {"lat": 47.747747747747745, "lon": 37.361913746615215, "grid_id": "212:111", "value": 32.533, "rank": 15, "radius": 20.310823583503172, "color": "#f97316", "popup": "event_count: 2658<br>severity_sum: 11745.855<br>risk_score: 41.292<br>priority_score: 32.533"}, {"lat": 47.52252252252252, "lon": 36.01553847646692, "grid_id": "211:107", "value": 31.801, "rank": 16, "radius": 20.13758359690035, "color": "#f97316", "popup": "event_count: 2688<br>severity_sum: 11323.52<br>risk_score: 41.091<br>priority_score: 31.801"}, {"lat": 46.846846846846844, "lon": 33.32278793617033, "grid_id": "208:99", "value": 31.364, "rank": 17, "radius": 20.03329629149229, "color": "#f97316", "popup": "event_count: 2707<br>severity_sum: 11921.232<br>risk_score: 41.427<br>priority_score: 31.364"}, {"lat": 47.747747747747745, "lon": 36.352132294003994, "grid_id": "212:108", "value": 29.92, "rank": 18, "radius": 19.683148769947167, "color": "#f97316", "popup": "event_count: 2441<br>severity_sum: 10309.648<br>risk_score: 38.097<br>priority_score: 29.92"}, {"lat": 48.873873873873876, "lon": 38.37169519922644, "grid_id": "217:114", "value": 29.832, "rank": 19, "radius": 19.66152158165877, "color": "#f97316", "popup": "event_count: 1858<br>severity_sum: 7422.177<br>risk_score: 30.081<br>priority_score: 29.832"}, {"lat": 49.54954954954955, "lon": 38.035101381689365, "grid_id": "220:113", "value": 29.741, "rank": 20, "radius": 19.63927767785231, "color": "#f97316", "popup": "event_count: 2620<br>severity_sum: 11395.245<br>risk_score: 39.361<br>priority_score: 29.741"}, {"lat": 50.450450450450454, "lon": 30.630037395873735, "grid_id": "224:91", "value": 28.52, "rank": 21, "radius": 19.335631100292538, "color": "#f97316", "popup": "event_count: 210<br>severity_sum: 1015.315<br>risk_score: 4.173<br>priority_score: 28.52"}, {"lat": 46.62162162162162, "lon": 32.31300648355911, "grid_id": "207:96", "value": 27.523, "rank": 22, "radius": 19.082870504486376, "color": "#f97316", "popup": "event_count: 2206<br>severity_sum: 9617.066<br>risk_score: 33.937<br>priority_score: 27.523"}, {"lat": 50.22522522522522, "lon": 36.352132294003994, "grid_id": "223:108", "value": 26.571, "rank": 23, "radius": 18.837028616270672, "color": "#f97316", "popup": "event_count: 2124<br>severity_sum: 9302.187<br>risk_score: 34.091<br>priority_score: 26.571"}, {"lat": 47.52252252252252, "lon": 35.34235084139277, "grid_id": "211:105", "value": 25.313, "rank": 24, "radius": 18.50557654454569, "color": "#f97316", "popup": "event_count: 1998<br>severity_sum: 8611.447<br>risk_score: 32.213<br>priority_score: 25.313"}, {"lat": 50.450450450450454, "lon": 30.29344357833666, "grid_id": "224:90", "value": 24.682, "rank": 25, "radius": 18.336045385909607, "color": "#f97316", "popup": "event_count: 68<br>severity_sum: 344.978<br>risk_score: 1.388<br>priority_score: 24.682"}];
+records.forEach((record) => {
+  const marker = L.circleMarker([record.lat, record.lon], {
+    radius: record.radius,
+    color: record.color,
+    weight: 1.4,
+    fillColor: record.color,
+    fillOpacity: 0.62
+  }).addTo(map);
+  const rank = false ? `<strong>Rank ${record.rank}</strong><br>` : '';
+  marker.bindPopup(`${rank}<strong>Grid ${escapeHtml(record.grid_id)}</strong><br>Hotspot priority: ${record.value}<br>${record.popup}`);
+});
+addLegend('Hotspot priority', ['Darker/larger circles represent higher values.', `Mapped grid cells: ${records.length.toLocaleString()}`]);
+
+  </script>
+</body>
+</html>

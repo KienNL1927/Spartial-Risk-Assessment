@@ -1,0 +1,66 @@
+{
+  "rows": 7,
+  "scenarios": [
+    "10km_grid",
+    "25km_grid",
+    "50km_grid",
+    "baseline_priority_weights",
+    "risk_heavy_priority",
+    "exposure_heavy_priority",
+    "accessibility_heavy_priority"
+  ],
+  "grid_size_scenarios": [
+    {
+      "scenario": "10km_grid",
+      "grid_cells": 1637,
+      "top_grid_id": "518:242",
+      "top_event_count": 2189
+    },
+    {
+      "scenario": "25km_grid",
+      "grid_cells": 597,
+      "top_grid_id": "214:112",
+      "top_event_count": 7531
+    },
+    {
+      "scenario": "50km_grid",
+      "grid_cells": 241,
+      "top_grid_id": "107:56",
+      "top_event_count": 18501
+    }
+  ],
+  "priority_weight_scenarios": [
+    {
+      "scenario": "baseline_priority_weights",
+      "risk_weight": 0.6,
+      "exposure_weight": 0.25,
+      "accessibility_weight": 0.15,
+      "top_grid_id": "214:112",
+      "top_priority_score": 67.16859337428087
+    },
+    {
+      "scenario": "risk_heavy_priority",
+      "risk_weight": 0.75,
+      "exposure_weight": 0.15,
+      "accessibility_weight": 0.1,
+      "top_grid_id": "214:112",
+      "top_priority_score": 79.36307997351034
+    },
+    {
+      "scenario": "exposure_heavy_priority",
+      "risk_weight": 0.45,
+      "exposure_weight": 0.4,
+      "accessibility_weight": 0.15,
+      "top_grid_id": "214:112",
+      "top_priority_score": 53.63430028106296
+    },
+    {
+      "scenario": "accessibility_heavy_priority",
+      "risk_weight": 0.45,
+      "exposure_weight": 0.2,
+      "accessibility_weight": 0.35,
+      "top_grid_id": "214:112",
+      "top_priority_score": 58.993526257016775
+    }
+  ]
+}

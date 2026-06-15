@@ -1,0 +1,9 @@
+{
+  "horizon_days": 14,
+  "method": "random_forest_regressor",
+  "metrics": {
+    "mae": 1.2519747878050307
+  },
+  "rows": 30,
+  "top_grid_id": "215:112"
+}
