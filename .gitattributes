@@ -1,2 +1,6 @@
+*.joblib filter=lfs diff=lfs merge=lfs -text
+C:/Users/Admin/Documents/Spatial filter=lfs diff=lfs merge=lfs -text
+Risk filter=lfs diff=lfs merge=lfs -text
+Assessment/outputs/analysis/clean_events.csv filter=lfs diff=lfs merge=lfs -text
 outputs/analysis/clean_events.csv filter=lfs diff=lfs merge=lfs -text
 outputs/predictions/model.joblib filter=lfs diff=lfs merge=lfs -text
